@@ -1,0 +1,33 @@
+{
+  "id": "atuin-sync",
+  "recipe": "atuin-sync-v1",
+  "version": "18.25.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-atuin-sync#readme",
+  "official": "https://github.com/atuinsh/atuin",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Atuin Sync Server",
+      "auth": "Atuin contributors",
+      "descript": "Synchronize encrypted Atuin shell history between devices using a server on your NAS.",
+      "important": "Create users from Docker Manager and point Atuin clients at port 19224.",
+      "release_note": "Initial TOS release based on Atuin Server 18.25.1."
+    },
+    "zh-cn": {
+      "name": "Atuin Sync Server",
+      "auth": "Atuin 贡献者",
+      "descript": "使用 NAS 上的服务在多台设备之间同步加密的 Atuin Shell 历史。",
+      "important": "在 Docker 管理器中创建账号，并将 Atuin 客户端指向 19224 端口。",
+      "release_note": "基于 Atuin Server 18.25.1 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Atuin Sync Server",
+      "auth": "Atuin 貢獻者",
+      "descript": "使用 NAS 上的服務在多台裝置之間同步加密的 Atuin Shell 歷史。",
+      "important": "在 Docker 管理員中建立帳號，並將 Atuin 用戶端指向 19224 連接埠。",
+      "release_note": "以 Atuin Server 18.25.1 為基礎的首個 TOS 版本。"
+    }
+  }
+}

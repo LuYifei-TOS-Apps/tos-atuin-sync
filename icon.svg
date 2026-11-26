@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Atuin Sync Server">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#223c56"/>
+  <path d="m57 84 30 24-30 24m51 1h39" fill="none" stroke="#d3e9f7" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+  <path d="M181 118a36 36 0 1 1-11 69m-8-20 8 20 20-8" fill="none" stroke="#68bca9" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+</svg>
